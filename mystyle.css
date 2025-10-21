@@ -1,0 +1,278 @@
+@font-face {
+  font-family: 'myFont';
+  src: url(fonts/sangbleu-sans-regular.ttf);
+}
+@font-face {
+  font-family: myFont2;
+  src: url(fonts/Gill\ Sans\ Light.otf)
+}
+
+* {
+   font-family: 'myFont' !important;
+}
+
+.fal{
+   font-family: 'Font Awesome 5 Pro' !important;
+}
+.fab{
+   font-family: 'Font Awesome 5 Brands' !important;
+}
+
+
+.fa, .fas{
+   font-family: 'Font Awesome 5 Pro' !important;
+}
+
+
+
+.sticky-header{
+   background-color: #1f1f1f;
+}
+
+/* banner-section */
+.banner-section {
+    padding: 300px 0px;
+}
+
+.banner-section .content-box{
+   text-align: center !important;
+}
+
+.banner-section .content-box h2 {
+   font-family: 'myFont' !important;
+   font-size: clamp(2.063rem, 0.281rem + 7.12vw, 5.625rem) !important;
+   line-height: 1.2 !important;
+   font-weight: 300;
+}
+
+.banner-section .content-box p:first-child{
+   font-size: clamp(0.75rem, 0.563rem + 0.75vw, 1.125rem);
+   font-family: myFont2 !important;
+   letter-spacing: .1em;
+   margin-bottom: 20px;
+}
+/* banner-section End */
+
+
+/* feature-section */
+.feature-block .inner-box{
+   box-shadow: none !important;
+}
+
+.feature-block .inner-box .lower-content{
+   padding: 35px 0 !important;
+}
+
+.feature-block .inner-box .lower-content h4{
+   font-weight: 300;
+}
+
+@media (min-width: 1024px) {
+   .mypadding{
+      padding: 0 8rem !important;
+   }
+
+}
+
+
+/* feature-section End */
+
+
+
+
+
+/* Video */
+
+.videoSection {
+  position: relative;
+  background-color: black;
+  height: 100vh;
+  min-height: 25rem;
+  width: 100%;
+  overflow: hidden;
+}
+
+.videoSection video {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  min-width: 100%;
+  min-height: 100%;
+  width: auto;
+  height: auto;
+  z-index: 0;
+  -ms-transform: translateX(-50%) translateY(-50%);
+  -moz-transform: translateX(-50%) translateY(-50%);
+  -webkit-transform: translateX(-50%) translateY(-50%);
+  transform: translateX(-50%) translateY(-50%);
+}
+
+.videoSection .container {
+  position: relative;
+  z-index: 2;
+}
+
+.videoSection .overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 100%;
+  width: 100%;
+  background-color: black;
+  opacity: 0.5;
+  z-index: 1;
+}
+
+/* Media Query for devices withi coarse pointers and no hover functionality */
+
+/* This will use a fallback image instead of a video for devices that commonly do not support the HTML5 video element */
+
+@media (pointer: coarse) and (hover: none) {
+  .videoSection {
+    background: url('video/MOOOI_HayBale_Website_NoBumpers_Reduced.mp4') black no-repeat center center scroll;
+  }
+
+  .videoSection video {
+    display: none;
+  }
+}
+
+
+/* more */
+
+.videoSection .container h1,p{
+  color: white;
+  /* margin-bottom: 30px; */
+}
+.videoSection .container h1{
+  font-size: clamp(2.313rem, 0.594rem + 6.88vw, 5.75rem) !important;
+}
+.videoSection .container p:first-child{
+   margin: 30px auto;
+   opacity: 0.5;
+}
+.videoSection .container .lead{
+   max-width: clamp(20rem, 8.125rem + 47.5vw, 43.75rem);
+   margin: 30px auto;
+   font-size: clamp(0.938rem, 0.781rem + 0.63vw, 1.25rem);
+}
+
+.styles_container{
+   background-color: white;
+   box-shadow: 3px 3px 10px rgb(from var(black) r g b/10%);
+   border-radius: 2.5em;
+   height: 2.5em;
+}
+.styles_container .styles_label{
+   display: flex;
+   align-items: center;
+   height: 100%;
+   color: rgb(48, 48, 48);
+   font-size: clamp(0.938rem, 0.781rem + 0.63vw, 1.25rem);
+   padding: 0 1em;
+}
+
+/* Video End */
+
+
+
+
+
+/* 50% image 50% text */
+.object-fit-cover {
+  object-fit: cover;
+  width: 100%;
+  height: 100%;
+}
+
+.style5050 .col-md-6 {
+   padding-left: 0 !important;
+   padding-right: 0 !important;
+}
+
+.mycolor{
+   background-color: #4c363a;
+}
+
+.text--area h1{
+   font-size: clamp(2rem, 0.188rem + 7.25vw, 5.625rem);
+   color: white; 
+}
+.text--area p:first-child{
+   opacity: 0.5;
+   font-size: clamp(0.625rem, 0.469rem + 0.63vw, 0.938rem);
+   letter-spacing: 2px;
+}
+
+.text--area p:last-child{
+   font-size: clamp(0.875rem, 0.75rem + 0.5vw, 1.125rem);
+}
+
+   
+.morepadding{ 
+    line-height: 1.5;
+    font-size: clamp(0.938rem, 0.719rem + 0.88vw, 1.375rem);
+    padding-left: 50px !important;
+    padding-right: 50px !important;
+  }
+
+
+.mycolor2{
+   background-color: #e3d9c6;
+}
+.mycolor2 h1{
+   color: black;
+}
+.mycolor2 p{
+   color: black;
+}
+
+
+.mycolor3{
+   background-color: #1f1f1f;
+}
+.mycolor3 h1{
+   color: white;
+}
+.mycolor3 p{
+   color: white;
+}
+
+.mycolor4{
+   background-color: #30323b;
+}
+.mycolor4 h1{
+   color: white;
+}
+.mycolor4 p{
+   color: white;
+}
+
+.mycolor5{
+   background-color: #f2f2f2;
+}
+.mycolor5 h1{
+   color: #1f1f1f;
+}
+.mycolor5 p{
+   color: #1f1f1f;
+}
+
+/* 50% END */
+
+/* Footer */
+.widget-title h3{
+   font-weight: 300 !important;
+   margin-bottom: 20px;
+}
+
+
+.bg-color-2, .footer-bottom{
+   background-color: black !important;
+}
+/* Footer END */
+
+
+.scroll-top{
+   background-color: black;
+}
